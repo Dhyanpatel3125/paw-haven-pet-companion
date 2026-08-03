@@ -75,7 +75,7 @@ export function ShopGrid({ limit, compact = false }: { limit?: number; compact?:
                 min={10}
                 max={120}
                 step={5}
-                onValueChange={([v]) => setMaxPrice(v)}
+                onValueChange={(v) => setMaxPrice(v[0] ?? 120)}
                 aria-label="Maximum price"
               />
             </div>
